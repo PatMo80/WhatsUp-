@@ -1,0 +1,21 @@
+/* WhatsUp: Anpassungen fuer Handy-Bildschirme */
+@media only screen and (max-width: 600px) {
+  .mx_AuthPage { overflow-x: hidden !important; }
+  .mx_AuthPage_modal {
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+    border-radius: 0 !important;
+  }
+  .mx_AuthHeader { display: none !important; }
+  .mx_AuthBody,
+  .mx_Welcome {
+    width: 100% !important;
+    max-width: 100vw !important;
+    min-width: 0 !important;
+    padding: 32px 20px 20px !important;
+    border-radius: 0 !important;
+    box-sizing: border-box !important;
+  }
+  .mx_Welcome * { max-width: 100%; box-sizing: border-box; }
+}

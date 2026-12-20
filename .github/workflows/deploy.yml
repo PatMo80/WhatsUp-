@@ -55,6 +55,8 @@ jobs:
                         {"src":"branding/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]' \
              site/manifest.json > manifest.tmp && mv manifest.tmp site/manifest.json
           cp branding/icon-32.png site/favicon.ico 2>/dev/null || true
+          # eigene Handy-Anpassungen einbinden
+          sed -i 's|</head>|<link rel="stylesheet" href="branding/whatsup.css"></head>|' site/index.html
           touch site/.nojekyll
 
       - uses: actions/configure-pages@v5
