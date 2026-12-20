@@ -1,0 +1,80 @@
+{
+    "default_server_config": {
+        "m.homeserver": {
+            "base_url": "https://matrix-client.matrix.org",
+            "server_name": "matrix.org"
+        },
+        "m.identity_server": {
+            "base_url": "https://vector.im"
+        }
+    },
+    "disable_custom_urls": false,
+    "disable_guests": true,
+    "disable_3pid_login": false,
+    "brand": "WhatsUp",
+    "default_theme": "custom-WhatsUp Dunkel",
+    "default_country_code": "DE",
+    "show_labs_settings": false,
+    "mobile_guide_toast": false,
+    "room_directory": {
+        "servers": ["matrix.org"]
+    },
+    "branding": {
+        "auth_header_logo_url": "branding/logo.svg",
+        "welcome_background_url": "branding/background.svg",
+        "auth_footer_links": [
+            { "text": "Quellcode (AGPL-3.0)", "url": "https://github.com/element-hq/element-web" }
+        ]
+    },
+    "setting_defaults": {
+        "language": "de",
+        "UIFeature.Feedback": false,
+        "UIFeature.registration": true,
+        "UIFeature.passwordReset": true,
+        "custom_themes": [
+            {
+                "name": "WhatsUp Dunkel",
+                "is_dark": true,
+                "fonts": {
+                    "faces": [
+                        {
+                            "font-family": "Nunito",
+                            "src": [{ "url": "branding/Nunito.woff2", "format": "woff2" }]
+                        }
+                    ],
+                    "general": "Nunito, system-ui, sans-serif"
+                },
+                "colors": {
+                    "accent-color": "#6d8bff",
+                    "primary-color": "#6d8bff",
+                    "warning-color": "#e3646f",
+                    "sidebar-color": "#0a0b0f",
+                    "roomlist-background-color": "#12141a",
+                    "roomlist-text-color": "#f1f3f8",
+                    "roomlist-text-secondary-color": "#9aa1b0",
+                    "roomlist-highlights-color": "#1a2747",
+                    "roomlist-separator-color": "#2a2d35",
+                    "timeline-background-color": "#17191e",
+                    "timeline-text-color": "#f1f3f8",
+                    "timeline-text-secondary-color": "#9aa1b0",
+                    "timeline-highlights-color": "#221d13",
+                    "username-colors": ["#6d8bff", "#d9a650", "#62d48f", "#e3646f", "#4fb0c6", "#b48cff", "#f0b37e", "#9aa1b0"],
+                    "avatar-background-colors": ["#2b3c72", "#8a6a32", "#2f7a52", "#8a3a42", "#2a6b7a", "#5a4a8a", "#7a5a32", "#3a3f4b"]
+                },
+                "compound": {
+                    "--cpd-color-bg-canvas-default": "#0a0b0f",
+                    "--cpd-color-bg-subtle-secondary": "#17191e",
+                    "--cpd-color-text-action-accent": "#6d8bff",
+                    "--cpd-color-icon-accent-tertiary": "#6d8bff",
+                    "--cpd-color-bg-action-primary-rest": "#2b3c72",
+                    "--cpd-color-text-critical-primary": "#e3646f",
+                    "--cpd-color-text-success-primary": "#62d48f"
+                }
+            }
+        ]
+    },
+    "element_call": {
+        "brand": "WhatsUp Anruf"
+    },
+    "privacy_policy_url": "https://matrix.org/legal/privacy-notice"
+}
