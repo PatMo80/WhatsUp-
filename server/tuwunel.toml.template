@@ -1,0 +1,19 @@
+[global]
+server_name = "__DOMAIN__"
+database_path = "/var/lib/tuwunel"
+address = ["0.0.0.0"]
+port = 8008
+
+[global.registration]
+# Konten nur mit Einladungscode (steht in der Datei reg_token)
+enable = true
+token_file = "/etc/tuwunel/.reg_token"
+displayname_suffix = ""
+
+[global.federation]
+# Geschlossene Gruppe: kein Kontakt zu anderen Matrix-Servern
+enable = false
+
+[global.well_known]
+client = "https://__DOMAIN__"
+server = "__DOMAIN__:443"

@@ -1,0 +1,24 @@
+services:
+  tuwunel:
+    image: ghcr.io/matrix-construct/tuwunel:latest
+    restart: unless-stopped
+    volumes:
+      - ./tuwunel.toml:/etc/tuwunel/tuwunel.toml:ro
+      - ./reg_token:/etc/tuwunel/.reg_token:ro
+      - db:/var/lib/tuwunel
+    environment:
+      TUWUNEL_CONFIG: /etc/tuwunel/tuwunel.toml
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+
+volumes:
+  db:
+  caddy_data:
